@@ -13,7 +13,7 @@ local LocalPlayer = Players.LocalPlayer
 local Mouse = LocalPlayer:GetMouse()
 
 -- [[ CONFIGURATION ]] --
-local USE_EXECUTOR = false
+local USE_EXECUTOR = true
 local WORKINK_URL = "https://work.ink/3cMQ/key-system"
 local VERIFY_ENDPOINT = "https://roblox-key-system.jasono0394.workers.dev/verify"
 
